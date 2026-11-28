@@ -77,11 +77,11 @@ For end-to-end measurements, compare the number of unique rows ingested with wal
 ## Validation evidence
 See `docs/validation-report.md` for independently rerun local tests, benchmark repetitions, and unverified integration checks.
 
-## CV-safe description
+## Implementation summary
 
 > Built a synthetic market-data pipeline using a C++17 feed generator, Kafka-compatible streaming, a Python consumer with post-transaction offset commits, PostgreSQL idempotent storage, and REST/WebSocket query endpoints; added unit tests, CI and a reproducible local C++ microbenchmark.
 
-Only use this claim once you have run and validated the full Docker stack yourself.
+The full Docker stack still requires an independently verified integration run.
 
 ## License
 MIT
