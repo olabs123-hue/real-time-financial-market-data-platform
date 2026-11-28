@@ -6,4 +6,4 @@ The script compiles the **current repository source** in Release/optimized mode 
 
 **Workload:** Current repository feed_producer synthetic in-memory generation/book updates/JSON serialization, excluding Kafka, PostgreSQL, API and network.
 
-This runner does not measure production end-to-end performance. Review the benchmark code and confirm tests pass before quoting results on a CV.
+This runner does not measure production end-to-end performance. Review the benchmark code and confirm tests pass before publishing general performance claims.
